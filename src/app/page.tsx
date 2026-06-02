@@ -74,15 +74,15 @@ export default function LandingPage() {
       ]}
       slides={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-caucasian-ladies-their-20s-wear-shirts-pants-posing-while-sitting-studio-pink-background-elegant-style-fashion-trends_197531-31991.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/modern-caucasian-ladies-their-20s-wear-shirts-pants-posing-while-sitting-studio-pink-background-elegant-style-fashion-trends_197531-31991.jpg?_wi=1",
           imageAlt: "Modern fashion store interior",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/school-scene-with-queer-teens_23-2150379345.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/school-scene-with-queer-teens_23-2150379345.jpg?_wi=1",
           imageAlt: "People shopping for clothes",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/spring-marketing-sales_23-2151949779.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/spring-marketing-sales_23-2151949779.jpg?_wi=1",
           imageAlt: "Denim collection display",
         },
         {
@@ -178,7 +178,7 @@ export default function LandingPage() {
               imageAlt: "Woman in denim jeans",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-caucasian-ladies-their-20s-wear-shirts-pants-posing-while-sitting-studio-pink-background-elegant-style-fashion-trends_197531-31991.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/modern-caucasian-ladies-their-20s-wear-shirts-pants-posing-while-sitting-studio-pink-background-elegant-style-fashion-trends_197531-31991.jpg?_wi=2",
           imageAlt: "high quality denim fabric close up",
         },
         {
@@ -195,7 +195,7 @@ export default function LandingPage() {
               imageAlt: "Diverse people smiling",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/school-scene-with-queer-teens_23-2150379345.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/school-scene-with-queer-teens_23-2150379345.jpg?_wi=2",
           imageAlt: "high quality denim fabric close up",
         },
         {
@@ -212,7 +212,7 @@ export default function LandingPage() {
               imageAlt: "Fashion runway show",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/spring-marketing-sales_23-2151949779.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/spring-marketing-sales_23-2151949779.jpg?_wi=2",
           imageAlt: "high quality denim fabric close up",
         },
       ]}
